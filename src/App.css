@@ -1,0 +1,173 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #020617, #111827, #0f172a);
+}
+
+.app {
+  min-height: 100vh;
+  display: flex;
+  color: white;
+}
+
+/* MENU */
+
+.menu {
+  width: 280px;
+  padding: 30px;
+  background: rgba(255,255,255,0.08);
+  border-right: 1px solid rgba(255,255,255,0.15);
+  backdrop-filter: blur(20px);
+}
+
+.logo {
+  font-size: 48px;
+  font-weight: 900;
+}
+
+.sub {
+  color: #94a3b8;
+  margin-bottom: 30px;
+}
+
+.menu button {
+  width: 100%;
+  padding: 16px;
+  margin-bottom: 12px;
+  border: none;
+  border-radius: 18px;
+  background: rgba(255,255,255,0.12);
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  text-align: left;
+  transition: 0.3s;
+}
+
+.menu button:hover {
+  background: #2563eb;
+  transform: translateX(5px);
+}
+
+.sair {
+  background: #ef4444 !important;
+  text-align: center !important;
+  margin-top: 30px;
+}
+
+.sair:hover {
+  background: #dc2626 !important;
+}
+
+/* CONTEÚDO */
+
+.conteudo {
+  flex: 1;
+  padding: 40px;
+  overflow-y: auto;
+}
+
+.titulo {
+  font-size: 48px;
+  font-weight: 900;
+  margin-bottom: 10px;
+}
+
+/* CARDS */
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 25px;
+  margin-top: 40px;
+}
+
+.card {
+  padding: 25px;
+  border-radius: 30px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.azul {
+  background: linear-gradient(135deg, #2563eb, #06b6d4);
+}
+
+.roxo {
+  background: linear-gradient(135deg, #7c3aed, #ec4899);
+}
+
+.verde {
+  background: linear-gradient(135deg, #16a34a, #22c55e);
+}
+
+.card p {
+  margin: 0;
+  opacity: 0.9;
+  font-size: 15px;
+}
+
+.card h2 {
+  font-size: 42px;
+  margin-top: 15px;
+  line-height: 1.2;
+}
+
+/* CAIXAS */
+
+.caixa {
+  margin-top: 40px;
+  padding: 35px;
+  border-radius: 30px;
+  background: rgba(255,255,255,0.1);
+  border: 1px solid rgba(255,255,255,0.15);
+  backdrop-filter: blur(20px);
+}
+
+/* SCROLL */
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #2563eb;
+  border-radius: 20px;
+}
+
+/* RESPONSIVO */
+
+@media (max-width: 900px) {
+
+  .app {
+    flex-direction: column;
+  }
+
+  .menu {
+    width: 100%;
+  }
+
+  .conteudo {
+    padding: 20px;
+  }
+
+  .titulo {
+    font-size: 36px;
+  }
+
+  .cards {
+    grid-template-columns: 1fr;
+  }
+
+  .card h2 {
+    font-size: 32px;
+  }
+}
